@@ -1,0 +1,129 @@
+{
+  "siteOrigin": "https://intercolegiallr.com",
+  "contacts": {
+    "whatsapp": "18093609604",
+    "phone": "18093609604",
+    "phoneAlternate": "18094591704",
+    "email": "intercolegialnavideno@gmail.com",
+    "instagram": "https://instagram.com/intercolegial_navideno_lr"
+  },
+  "heroSlides": [
+    {
+      "src": "assets/galeria/partido-desde-gradas-1.webp",
+      "caption": "La pasión llena el coliseo",
+      "subcaption": "Baloncesto escolar y comunidad en La Romana"
+    },
+    {
+      "src": "assets/galeria/tiro-libre-2025.webp",
+      "caption": "La emoción del juego",
+      "subcaption": "Copa Intercolegial · La Romana"
+    },
+    {
+      "src": "assets/galeria/bandeja-jugador-30.webp",
+      "caption": "Talento en la cancha",
+      "subcaption": "Atletas de los centros educativos"
+    },
+    {
+      "src": "assets/galeria/defensa-en-equipo.webp",
+      "caption": "Jugar en equipo",
+      "subcaption": "Respeto, disciplina y juego limpio"
+    },
+    {
+      "src": "assets/galeria/tiro-suspension.webp",
+      "caption": "Una tradición que sigue viva",
+      "subcaption": "La Copa Intercolegial de Baloncesto Navideño"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué es la Copa Intercolegial de Baloncesto Navideño?",
+      "answer": "Es un encuentro deportivo escolar de La Romana que reúne a centros educativos, jóvenes atletas, familias y comunidad alrededor del baloncesto."
+    },
+    {
+      "question": "¿Cómo puedo inscribir a mi centro educativo?",
+      "answer": "Completa el formulario de inscripción de este sitio. Al enviarlo, se abrirá WhatsApp con el mensaje preparado; revisa y envía el mensaje para que la organización reciba la solicitud."
+    },
+    {
+      "question": "¿Quiénes pueden participar?",
+      "answer": "La Copa está dirigida a centros educativos. Las edades, categorías y requisitos de cada edición deben confirmarse directamente con la organización."
+    },
+    {
+      "question": "¿Cuándo y dónde se juega la próxima edición?",
+      "answer": "Las fechas, horarios y sede pueden variar por edición. Confírmalos con la organización por los canales oficiales antes de planificar tu participación."
+    },
+    {
+      "question": "¿Hay una cuota de inscripción?",
+      "answer": "El sitio no publica una tarifa vigente. Consulta el costo y cualquier requisito de inscripción directamente con la organización."
+    },
+    {
+      "question": "¿Cómo puedo patrocinar o colaborar?",
+      "answer": "Escribe a la organización desde la sección de contacto para conversar sobre patrocinio, alianzas y otras formas de apoyar el deporte escolar."
+    },
+    {
+      "question": "¿Dónde puedo consultar el reglamento?",
+      "answer": "Visita la sección Reglamento. Si necesitas confirmar una regla o una actualización de la edición actual, comunícate con la organización."
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Copa Intercolegial de Baloncesto Navideño | La Romana",
+      "description": "Conoce la Copa Intercolegial de Baloncesto Navideño de La Romana: historia, legado, participación, galería y contacto oficial."
+    },
+    "historia": {
+      "title": "Historia de la Copa Intercolegial | La Romana",
+      "description": "Conoce cómo nació la Copa Intercolegial de Baloncesto Navideño y cómo reúne a colegios, atletas, familias y comunidad en La Romana."
+    },
+    "legado": {
+      "title": "Legado de Erick Abreu | Copa Intercolegial",
+      "description": "La historia de Erick Abreu y el legado deportivo que inspira a la Copa Intercolegial de Baloncesto Navideño de La Romana."
+    },
+    "valores": {
+      "title": "Misión, visión y valores | Copa Intercolegial",
+      "description": "Conoce la misión, visión y valores que guían la Copa Intercolegial de Baloncesto Navideño en La Romana."
+    },
+    "reglamento": {
+      "title": "Reglamento | Copa Intercolegial de La Romana",
+      "description": "Consulta la información y los lineamientos publicados para participar en la Copa Intercolegial de Baloncesto Navideño."
+    },
+    "exjugadores": {
+      "title": "Exjugadores | Copa Intercolegial",
+      "description": "Historias de atletas que han pasado por la Copa Intercolegial de Baloncesto Navideño de La Romana."
+    },
+    "destacados": {
+      "title": "Atletas destacados | Copa Intercolegial",
+      "description": "Conoce a participantes y momentos destacados de la Copa Intercolegial de Baloncesto Navideño."
+    },
+    "galeria": {
+      "title": "Galería de fotos | Copa Intercolegial La Romana",
+      "description": "Revive partidos, equipos, ceremonias y momentos de la Copa Intercolegial de Baloncesto Navideño en La Romana."
+    },
+    "patrocinadores": {
+      "title": "Patrocinadores | Copa Intercolegial",
+      "description": "Conoce cómo apoyar la Copa Intercolegial de Baloncesto Navideño y contribuir al deporte escolar en La Romana."
+    },
+    "comunidad": {
+      "title": "Comunidad | Copa Intercolegial La Romana",
+      "description": "La Copa conecta colegios, familias, atletas y organizaciones de la comunidad de La Romana."
+    },
+    "desarrollo": {
+      "title": "Desarrollo deportivo | Copa Intercolegial",
+      "description": "El deporte como espacio de formación, disciplina y oportunidades para jóvenes de La Romana."
+    },
+    "inscripcion": {
+      "title": "Inscripción | Copa Intercolegial La Romana",
+      "description": "Solicita información para inscribir a tu centro educativo en la Copa Intercolegial de Baloncesto Navideño."
+    },
+    "contacto": {
+      "title": "Contacto | Copa Intercolegial de La Romana",
+      "description": "Contacta a la organización de la Copa Intercolegial por WhatsApp, teléfono, correo o Instagram."
+    },
+    "legal": {
+      "title": "Aviso legal y privacidad | Copa Intercolegial",
+      "description": "Consulta las condiciones de uso, privacidad y cookies del sitio de la Copa Intercolegial de Baloncesto Navideño."
+    },
+    "preguntas-frecuentes": {
+      "title": "Preguntas frecuentes | Copa Intercolegial",
+      "description": "Respuestas sobre participación, inscripción, fechas, categorías y apoyo a la Copa Intercolegial de Baloncesto Navideño."
+    }
+  }
+}

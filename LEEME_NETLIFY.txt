@@ -1,0 +1,15 @@
+COPA INTERCOLEGIAL — PAQUETE PARA NETLIFY
+
+Subida inicial
+1. Extrae este ZIP en una carpeta.
+2. En Netlify, crea un sitio y arrastra la carpeta del sitio (o vuelve a comprimir su contenido si el formulario de Netlify pide un ZIP).
+3. Netlify asignará una dirección temporal *.netlify.app; luego puedes conectar tu dominio.
+
+IMPORTANTE: dominio y SEO absoluto
+El SEO del sitio está configurado con https://intercolegiallr.com en los enlaces canónicos, las tarjetas de redes sociales, sitemap.xml, robots.txt y el editor. Antes de desplegar, confirma que este dominio está conectado a este sitio en Netlify y sirve la versión más reciente.
+
+Panel de contenido
+Abre /admin/ en el sitio para editar teléfonos, WhatsApp, correo, Instagram, fotos/textos de portada, preguntas frecuentes y títulos/descripciones SEO. El panel descarga content.json; reemplaza ese archivo en la carpeta del sitio y vuelve a desplegar. En alojamiento estático no puede escribir ni publicar cambios directamente.
+
+Validación pendiente
+Los números y enlaces se conservaron del ZIP original: WhatsApp +1 809-360-9604, teléfono alterno +1 809-459-1704, correo e Instagram. No se verificó que la organización controle esas cuentas ni se probaron teléfonos/Safari reales. Revisa esos datos y prueba los enlaces en un móvil antes de anunciar el sitio.
